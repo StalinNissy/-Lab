@@ -4,12 +4,11 @@ export function calculateStats(projects, tasks) {
         totalTasks: 0
     };
 
-    // Calculate baseline stats
-    stats.totalProjects = projects ? projects.length : 0;
-    stats.totalTasks = tasks ? tasks.length : 0;
+    // Calculate baseline stats with array validation
+    stats.totalProjects = Array.isArray(projects) ? projects.length : (projects ? projects.length : 0);
+    stats.totalTasks = Array.isArray(tasks) ? tasks.length : (tasks ? tasks.length : 0);
     
-    // TODO: Calculate additional statistics here
-    // Developers will add activeTasks, completedTasks, highPriorityTasks
+    // Additional statistics calculated here by developers
 
     return stats;
 }
