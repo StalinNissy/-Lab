@@ -1,5 +1,11 @@
-export function getProjects(projects, filters = {}) {
-    let filteredProjects = [...projects];
+/**
+ * Filters and sorts projects based on search criteria and status filters.
+ * @param {Array} projects - List of project objects
+ * @param {Object} filters - Filter criteria (search, status)
+ * @returns {Array} Filtered and sorted projects
+ */
+export function getProjects(projects = [], filters = {}) {
+    let filteredProjects = Array.isArray(projects) ? [...projects] : [];
 
     // Search by project name (case-insensitive)
     if (filters && filters.search) {
