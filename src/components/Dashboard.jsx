@@ -41,7 +41,7 @@ function Dashboard() {
                 
                 {/* CONFLICT ZONE 5: DASHBOARD CONTROLS */}
                 <div className="dashboard-controls">
-                    {/* Project Search (Developer A) */}
+                    {/* Project Search & Status Filter (Developer A) */}
                     <div className="search-control">
                         <input
                             type="text"
@@ -50,6 +50,18 @@ function Dashboard() {
                             onChange={(e) => setProjectFilters(prev => ({ ...prev, search: e.target.value }))}
                             className="search-input"
                         />
+                    </div>
+                    <div className="filter-control">
+                        <select
+                            value={projectFilters.status || 'All'}
+                            onChange={(e) => setProjectFilters(prev => ({ ...prev, status: e.target.value }))}
+                            className="status-select"
+                        >
+                            <option value="All">All Statuses</option>
+                            <option value="Active">Active</option>
+                            <option value="Completed">Completed</option>
+                            <option value="Archived">Archived</option>
+                        </select>
                     </div>
                     <div className="stat-card">
                         <span>Total Tasks: {stats.totalTasks}</span>
