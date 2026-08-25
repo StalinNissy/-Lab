@@ -39,7 +39,7 @@ function Dashboard() {
             <header className="dashboard-header">
                 <h1>Project Management Dashboard</h1>
                 
-                {/* CONFLICT ZONE 5: DASHBOARD CONTROLS */}
+                {/* DASHBOARD CONTROLS — Developer A: Search & Status Filter */}
                 <div className="dashboard-controls">
                     {/* Project Search & Status Filter (Developer A) */}
                     <div className="search-control">
