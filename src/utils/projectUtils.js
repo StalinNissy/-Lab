@@ -24,5 +24,6 @@ export function getProjects(projects = [], filters = {}) {
         );
     }
 
+    // Return filtered projects sorted by creation date (newest first)
     return filteredProjects.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
 }
