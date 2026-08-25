@@ -41,7 +41,16 @@ function Dashboard() {
                 
                 {/* CONFLICT ZONE 5: DASHBOARD CONTROLS */}
                 <div className="dashboard-controls">
-                    {/* Developers will add UI controls here: Project Search, Filters, Stats UI, Sorting UI */}
+                    {/* Project Search (Developer A) */}
+                    <div className="search-control">
+                        <input
+                            type="text"
+                            placeholder="Search projects..."
+                            value={projectFilters.search || ''}
+                            onChange={(e) => setProjectFilters(prev => ({ ...prev, search: e.target.value }))}
+                            className="search-input"
+                        />
+                    </div>
                     <div className="stat-card">
                         <span>Total Tasks: {stats.totalTasks}</span>
                     </div>
