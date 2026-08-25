@@ -49,7 +49,18 @@ function Dashboard() {
                             value={projectFilters.search || ''}
                             onChange={(e) => setProjectFilters(prev => ({ ...prev, search: e.target.value }))}
                             className="search-input"
+                            aria-label="Search projects"
                         />
+                        {projectFilters.search && (
+                            <button
+                                type="button"
+                                className="clear-search-btn"
+                                onClick={() => setProjectFilters(prev => ({ ...prev, search: '' }))}
+                                aria-label="Clear project search"
+                            >
+                                ×
+                            </button>
+                        )}
                     </div>
                     <div className="filter-control">
                         <select
