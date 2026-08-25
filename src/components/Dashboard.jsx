@@ -64,6 +64,9 @@ function Dashboard() {
                         </select>
                     </div>
                     <div className="stat-card">
+                        <span>Total Projects: {stats.totalProjects}</span>
+                    </div>
+                    <div className="stat-card">
                         <span>Total Tasks: {stats.totalTasks}</span>
                     </div>
                 </div>
