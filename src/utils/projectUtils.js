@@ -11,5 +11,12 @@ export function getProjects(projects, filters = {}) {
         }
     }
 
+    // Filter by project status (Active, Completed, Archived)
+    if (filters && filters.status && filters.status !== 'All') {
+        filteredProjects = filteredProjects.filter(project =>
+            project.status.toLowerCase() === filters.status.toLowerCase()
+        );
+    }
+
     return filteredProjects.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
 }
