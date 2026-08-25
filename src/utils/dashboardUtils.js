@@ -5,10 +5,11 @@ export function calculateStats(projects, tasks) {
     };
 
     // Calculate baseline stats
-    stats.totalTasks = tasks.length;
+    stats.totalProjects = projects ? projects.length : 0;
+    stats.totalTasks = tasks ? tasks.length : 0;
     
     // TODO: Calculate additional statistics here
-    // Developers will add totalProjects, activeTasks, completedTasks, highPriorityTasks
+    // Developers will add activeTasks, completedTasks, highPriorityTasks
 
     return stats;
 }
